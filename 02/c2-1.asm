@@ -1,4 +1,4 @@
-# vim:ft=nasm
+; vim:ft=nasm
 
 global _start
 
